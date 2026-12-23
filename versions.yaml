@@ -39,6 +39,13 @@ versions:
     docker_tags:
       - "18.0"
 
+  - opencms: "17.0"
+    opencms_tag: "build_17_0_0"
+    base_image: "tomcat:9.0-jdk11@sha256:8c7fab406fe1c0a359542df4077f9fd5d9624070f537d9483cba123d90cfea93"
+    opencms_sha256: "8176583fbb5c87b0fb5c1d07f4311dbc49a3e51bbc6d0dabbe0abfe366af6557"
+    docker_tags:
+      - "17.0"
+
   - opencms: "16.0"
     opencms_tag: "build_16_0_0"
     base_image: "tomcat:9.0-jdk11@sha256:8c7fab406fe1c0a359542df4077f9fd5d9624070f537d9483cba123d90cfea93"
